@@ -1,5 +1,4 @@
 def je_tah_mozny(figurka, cilova_pozice, obsazene_pozice):
-<<<<<<< HEAD
     """
     Ověří, zda se král nebo jezdec může přesunout na danou pozici.
 
@@ -21,14 +20,6 @@ def je_tah_mozny(figurka, cilova_pozice, obsazene_pozice):
         return False
 
     # 3. KROK: Pohyb podle typu figury
-=======
-    if not (1 <= cil_radek <= 8 and 1 <= cil_sloupec <= 8):
-        return False
-
-    if cilova_pozice in obsazene_pozice:
-        return False
-
->>>>>>> ef9b567ca42610dbe8d3fbef26bb7d32c8b7c190
     dr = abs(cil_radek - akt_radek)
     ds = abs(cil_sloupec - akt_sloupec)
 
@@ -56,8 +47,4 @@ if __name__ == "__main__":
     print(je_tah_mozny(jezdec, (5, 4), obsazene_pozice)) # True (tvar L: 2 dolů, 1 doprava)
     print(je_tah_mozny(jezdec, (5, 5), obsazene_pozice)) # False (obsazeno)
     print(je_tah_mozny(jezdec, (4, 6), obsazene_pozice)) # False (neni tvar L)
-<<<<<<< HEAD
     print(je_tah_mozny(jezdec, (10, 3), obsazene_pozice))# False (mimo šachovnici)
-=======
-    print(je_tah_mozny(jezdec, (10, 3), obsazene_pozice))# False (mimo šachovnici)
->>>>>>> ef9b567ca42610dbe8d3fbef26bb7d32c8b7c190
