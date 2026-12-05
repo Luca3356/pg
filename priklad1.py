@@ -12,7 +12,7 @@ def process_numbers(numbers):
         if num > 5:
             result.append(num * 2)
     return result
-
+print(process_numbers([5,7.5,15]))
             
 
 # Pytest testy pro Příklad 1
