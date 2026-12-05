@@ -41,3 +41,42 @@ def test_shapes():
             shape = Shape()
         except TypeError:
             pass
+
+# Cvičný příklad: Výpočet mzdy zaměstnanců
+# Vytvoř abstraktní třídu Employee s abstraktní metodou calculate_pay(self) a dvě podtřídy:
+
+# HourlyEmployee — má atributy name, hourly_rate a hours_worked a vrací self.hourly_rate * self.hours_worked.
+
+# SalariedEmployee — má atributy name a monthly_salary a vrací self.monthly_salary.
+
+from abc import ABC, abstractmethod
+
+
+class Employee(ABC):
+    def __init__(self, name):
+        self.name = name
+
+    @abstractmethod
+    def calculate_pay(self):
+        pass
+
+
+class HourlyEmployee(Employee):
+    # Doplň __init__ a calculate_pay
+    pass
+
+
+class SalariedEmployee(Employee):
+    # Doplň __init__ a calculate_pay
+    pass
+
+class Rectagle(Shape):
+    def__init__(self, height, wight):
+    -
+        ...
+
+    def__init__
+    def__init__(self, height, weight):
+        self.height = height
+        self.weight = weight
+    for

@@ -51,7 +51,78 @@
 #     return num
 # print(collect_points([20, -10, 25, 15, 5])) 
 
+# Napiš funkci sum_valid_sales(sales), která sečte platné tržby ze seznamu sales (total = 0):
+
+# Pokud je tržba menší než 0 (sale < 0), přeskoč ji (continue) — jde o chybný záporný záznam.
+
+# Pokud je tržba rovna 0 (sale == 0), ukonči cyklus (break) — narazila jsi na konec směny / prázdný konec seznamu.
+
+# Jinak přičti tržbu k total (total += sale) a vrať total.
+
+# def sum_valid_sales(sales):
+#     total = 0
+#     for cena in sales:
+#         if cena < 0:
+#             continue
+#         if cena == 0:
+#             break
+#         total += cena
+#     return total
+        
+# Napiš funkci count_alerts(messages), která projde seznam textových zpráv messages a spočítá důležitá hlášení (alert_count = 0):
+
+# Pokud je zpráva prázdný řetězec (msg == ""), přeskoč ji (continue) — prázdný řádek nic neříká.
+
+# Pokud je zpráva přesně "STOP", ukonči cyklus (break) — dál už se nečte.
+
+# Jinak přičti 1 k alert_count (alert_count += 1) a na konci vrať alert_count.
+# def count_alerts(messages):
+#     alert_count = 0
+#     for zprava in messages:
+#         if zprava == "":
+#             continue
+#         if zprava == "STOP":
+#             break
+#         alert_count += 1
+#     return alert_count
+
+# Napiš funkci count_valid_temperatures(temperatures), která projde seznam naměřených teplot a spočítá platná měření (valid_count = 0):
+
+# Pokud je teplota menší než -50, přeskoč ji.
+
+# Pokud je teplota rovna 999, ukonči cyklus.
+
+# Jinak započti platnou teplotu a na konci vrať valid_count.
+# def count_valid_temperatures(temperatures):
+#     valid_cound = 0
+#     for teplota in temperatures:
+#         if teplota < -50:
+#             continue
+#         if teplota == 999:
+#             break
+#         valid_cound += 1
+#     return valid_cound
+
+# Příklad 1: Práce s podmínkami a cykly
+# Zadání:
+# Napište funkci `process_numbers`, která přijme seznam celých čísel. 
+# Funkce vrátí nový seznam, který obsahuje pouze čísla větší než 5, vynásobená 2.
+# Pokud seznam obsahuje číslo 10, ukončete zpracování seznamu a vraťte dosud vytvořený seznam.
+
+def process_numbers(numbers):
+    result = []
+    for num in numbers:
+        if num == 10:
+            break
+        if num > 5:
+            result.append(num * 2)
+    return result
 
 
 
-
+# Pytest testy pro Příklad 1
+def test_process_numbers():
+    assert process_numbers([1, 6, 3, 10, 8]) == [12]
+    assert process_numbers([7, 8, 10, 12]) == [14, 16]
+    assert process_numbers([1, 2, 3, 4]) == []
+    assert process_numbers([5, 6, 7, 15]) == [12, 14, 30]

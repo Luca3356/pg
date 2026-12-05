@@ -142,3 +142,37 @@
 #     data3 = ["ccc", "ddd", "eee"]
 
 #     print
+# prices = {
+#     "espresso": 55,
+#     "cappuccino": 70,
+#     "croissant": 45,
+# }
+
+# orders = [
+#     {"id": 1, "item": "espresso", "quantity": 2},
+#     {"id": 2, "item": "croissant", "quantity": 3},
+# ]
+
+# def add_total_prices(order_list, price_map):
+#     # Doplň cyklus for, který spočítá cenu pro každou objednávku
+#     # a uloží ji pod klíč "total_price"
+#     objednavka = []
+#     for obj in order_list:
+#         if pr
+
+import json
+import requests
+
+TODOS_URL = "https://jsonplaceholder.typicode.com/todos"
+
+def save_todo_summaries(url=TODOS_URL, filename="todos_summary.json"):
+    # 1. Stáhni data přes requests.get(url) a převeď přes .json()
+    # 2. V cyklu for doplň do každého záznamu "status_label"
+    # 3. Ulož do souboru přes with open(..., "w", encoding="utf-8") a json.dump(...)
+    # 4. Vrať True
+    pass
+    response = requests.get(url)
+    data = requests.json()
+    for vystup in data:
+     status_label = vystup["status_Label"]
+     
