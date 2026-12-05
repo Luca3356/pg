@@ -36,20 +36,21 @@
 # Na konci vrať výsledný zůstatek.
 
 #
-input ("Napiš body: ") 
+# input ("Napiš body: ") 
 
-def collect_points(events):
-    num = 0
-    for pocet in events:
-        if pocet < 0:
-            continue
-        if pocet + num > 50:
-            break
-        else:
-            num += pocet
+# def collect_points(events):
+#     num = 0
+#     for pocet in events:
+#         if pocet < 0:
+#             continue
+#         if pocet + num > 50:
+#             break
+#         else:
+#             num += pocet
        
-    return num
-print(collect_points([20, -10, 25, 15, 5])) 
+#     return num
+# print(collect_points([20, -10, 25, 15, 5])) 
+
 
 
 
